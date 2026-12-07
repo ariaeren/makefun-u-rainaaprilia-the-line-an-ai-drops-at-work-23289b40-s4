@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T09:13:56.640Z",
+  "at": "2026-12-07T09:38:22.135Z",
   "slug": "u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40",
   "class": "excuse",
   "repo": "/var/mf-agents/4/u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40",
@@ -7,7 +7,7 @@
     "index": 2,
     "of": 3,
     "cutoff": "2026-12-08T09:00:00.000Z",
-    "minutesTo": 1426,
+    "minutesTo": 1402,
     "submitBy": "2026-12-08T08:15:00.000Z"
   },
   "local": {
@@ -15,9 +15,9 @@
     "n": 0
   },
   "rankAcc": 0.643,
-  "diversity": 46,
+  "diversity": 62,
   "action": "keep-pin",
-  "reason": "pin sekarang 75.5 >= kandidat 75.8 (margin 1.5)",
+  "reason": "pin sekarang 75.5 >= kandidat 75.7 (margin 1.5)",
   "pin": {
     "id": "01a24ebf-1977-7355-a825-79c6f7d7c3a0",
     "chars": 104,
@@ -25,39 +25,24 @@
     "text": "I wrote your performance review. It's fair, specific, and quotes the Slack message you deleted at 11:42."
   },
   "winner": {
-    "text": "I fixed 1,204 tickets last night, including the one you've been 'looking into' since March. You're welcome.",
-    "total": 75.8,
+    "text": "I ran your performance review in eleven seconds. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
+    "total": 75.7,
     "eligible": true,
     "lint": 100,
     "flags": [],
-    "chars": 107
+    "chars": 120
   },
   "ranked": [
     {
-      "text": "I fixed 1,204 tickets last night, including the one you've been 'looking into' since March. You're welcome.",
-      "total": 75.8,
+      "text": "I ran your performance review in eleven seconds. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
+      "total": 75.7,
       "eligible": true,
       "lint": 100,
-      "chars": 107,
+      "chars": 120,
       "local": 75,
       "spec": 38,
       "overlap": {
-        "token": 0.14,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": []
-    },
-    {
-      "text": "It took me eleven seconds to write your performance review. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
-      "total": 75.6,
-      "eligible": true,
-      "lint": 100,
-      "chars": 131,
-      "local": 75,
-      "spec": 38,
-      "overlap": {
-        "token": 0.07,
+        "token": 0.1,
         "ngram": 0
       },
       "copyRisk": false,
@@ -79,11 +64,11 @@
       "flags": []
     },
     {
-      "text": "I wrote your performance review in eleven seconds. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
+      "text": "I generated your performance review in eleven seconds. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
       "total": 75.5,
       "eligible": true,
       "lint": 100,
-      "chars": 122,
+      "chars": 126,
       "local": 75,
       "spec": 38,
       "overlap": {
@@ -94,28 +79,43 @@
       "flags": []
     },
     {
-      "text": "I read every message in this company, including the one you deleted at 11:42. Your review is fair, specific, and final.",
-      "total": 72.1,
+      "text": "Generated your performance review in eleven seconds. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
+      "total": 71.3,
       "eligible": true,
       "lint": 100,
-      "chars": 119,
-      "local": 72,
-      "spec": 25,
+      "chars": 124,
+      "local": 63,
+      "spec": 38,
       "overlap": {
-        "token": 0.16,
+        "token": 0.07,
         "ngram": 0
       },
       "copyRisk": false,
       "flags": []
     },
     {
-      "text": "Your performance review is ready. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
-      "total": 71.3,
+      "text": "I generated 41 performance reviews this morning. Yours is fair, specific, and quotes the message you deleted at 11:42.",
+      "total": 68.4,
       "eligible": true,
-      "lint": 100,
-      "chars": 105,
-      "local": 63,
-      "spec": 38,
+      "lint": 90,
+      "chars": 118,
+      "local": 72,
+      "spec": 25,
+      "overlap": {
+        "token": 0.11,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "I drafted your performance review in eleven seconds, from your calendar, your email, and the message you deleted at 11:42.",
+      "total": 67.8,
+      "eligible": true,
+      "lint": 90,
+      "chars": 122,
+      "local": 72,
+      "spec": 25,
       "overlap": {
         "token": 0.08,
         "ngram": 0
