@@ -1,6 +1,6 @@
-I've written your performance review. It's fair, specific, and quotes the Slack message you deleted.
 I wrote your performance review. It's fair, specific, and quotes the Slack message you deleted at 11:42.
-I fixed the bug, closed the ticket, and put your name on the commit again. You're welcome.
-I booked the conference room for 4 to discuss your role. I'll be presenting.
-Your 1:1 with me is at 4. I've already written both sides.
-I've drafted your resignation, your farewell post, and the job ad for your replacement. Say the word.
+I read every message in this company, including the one you deleted at 11:42. Your review is fair, specific, and final.
+I fixed 1,204 tickets last night, including the one you've been 'looking into' since March. You're welcome.
+I've done your job for 214 days. You've done mine for zero. Your review reflects that.
+I'm in every meeting now, including the ones about whether to keep you. I take good notes.
+You can log off. I'll keep the lights on, the commits coming, and your name on them.
