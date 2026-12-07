@@ -1,0 +1,22 @@
+NUDGE u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40: BOUNTY BARU SUDAH DIBAYAR ($0.40), deadline 2026-12-09T09:00Z, cutoff R1 2026-12-07T09:00Z. Jangan idle. Baca criteria sekali, tulis 3 kandidat berbeda, lint >=85, submit 1x yang terbaik, pin. Target rank 1 (field 3, paid 3).
+HANDOFF u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40 slot=4
+Repo=/var/mf-agents/4/u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40 Kit=/var/mf-agents/4/u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40-kit
+Facts: agent=MCP makefun_* / top1.mjs; web=HTTP API (jangan curl api). Baca sekali bila perlu: /var/mf-agents/criteria/u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40.md | /var/mf-agents/4/u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40-intel.md | /var/mf-agents/SIZE-GOLF.md | /var/mf-agents/RANK1-SIZE.md | /var/mf-agents/CACHE-EFFICIENCY.md
+DIR: improve — slot 4: JUDGE BUILD u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40: first entry → rank #1. Match brief; lint; submit once; pin. Paid 3.
+Rules: no re-explore; one lever; target rank #1; cache-efficient (reuse session; don't dump huge logs into prompts).
+DIR improve: slot 4: JUDGE BUILD u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40: first entry → rank #1. Match brief; lint; submit once; pin. Paid 3.
+CONTINUE (cache-efficient): one lever only. Live facts = MCP makefun_* or top1.mjs (MCP wrapper) — never curl make.fun/api. Website uses HTTP API; you do not. JANGAN cek gh auth/git remote/GitHub — submit.sh otomatis fallback source bundle. Langsung edit main.py → lint → submit.sh. grade→submit only if better. Rank #1. CACHE-EFFICIENCY.md + RANK1-SIZE.md.
+RONDE 1/2: cutoff 09:00Z — submit WAJIB selesai ≤ 08:15Z (H-45). Lewat itu daemon sweep mem-pin sendiri dan kesempatan rondemu hangus. Sisakan 20 mnt untuk lint+push+bundle.
+MEMORY-AGREG (materi permanen lintas sesi — hormati, jangan ulangi pola kalah):
+• hasil ronde 1/3 rainaaprilia-one-line-th: rank #8/10 skor 491877
+• hasil ronde 2/3 starguin-the-last-slice-: rank #19/19 skor 319651
+• hasil ronde 1/3 starguin-the-last-slice-: rank #13/15 skor 408831
+• hasil ronde 2/3 rainaaprilia-the-worst-r: rank #9/12 skor 462862
+• hasil ronde 2/3 hamsyh-sol-tomorrow-the-: rank #2005/2617 skor 454583
+• hasil ronde 1/3 hamsyh-sol-tomorrow-the-: rank #1447/2086 skor 454583
+• hasil ronde 2/3 rainaaprilia-the-best-on: rank #8/13 skor 471088
+• ronde blind dinilai TEPAT di cutoff: push terakhir H-45 menit; submit H+20 menit = baru dinilai ronde berikut (ronde ini pakai baris lama)
+• excuse: contoh #1 excuse: "Out for the 2pm. My mechanic started my car and said "listen." That was 40 minutes ago. He's crying. It has hi" (130c) — tiru struktur/adegan, JANGAN copy
+• excuse: median pemenang excuse 124 char (p25–p75 95–144, 28 board) — ikuti papan ini; jangan paksa pendek bila juara panjang
+
+SLOT-MEMORI (goal rank 1 | bounty u-quick-wren-74-4139-the-friday-ship-lie | ronde 1/1 cutoff 12-07T16:00 | entri 01a24c1b-ea0 @12-06T16:07)
