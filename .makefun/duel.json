@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-07T04:28:01.172Z",
+  "at": "2026-12-07T09:13:56.640Z",
   "slug": "u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40",
   "class": "excuse",
   "repo": "/var/mf-agents/4/u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40",
   "round": {
-    "index": 1,
+    "index": 2,
     "of": 3,
-    "cutoff": "2026-12-07T09:00:00.000Z",
-    "minutesTo": 272,
-    "submitBy": "2026-12-07T08:15:00.000Z"
+    "cutoff": "2026-12-08T09:00:00.000Z",
+    "minutesTo": 1426,
+    "submitBy": "2026-12-08T08:15:00.000Z"
   },
   "local": {
     "source": "class_profile",
     "n": 0
   },
   "rankAcc": 0.643,
-  "diversity": 13,
+  "diversity": 46,
   "action": "keep-pin",
   "reason": "pin sekarang 75.5 >= kandidat 75.8 (margin 1.5)",
   "pin": {
@@ -49,6 +49,21 @@
       "flags": []
     },
     {
+      "text": "It took me eleven seconds to write your performance review. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
+      "total": 75.6,
+      "eligible": true,
+      "lint": 100,
+      "chars": 131,
+      "local": 75,
+      "spec": 38,
+      "overlap": {
+        "token": 0.07,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
       "text": "I wrote your performance review. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
       "total": 75.5,
       "eligible": true,
@@ -58,6 +73,21 @@
       "spec": 38,
       "overlap": {
         "token": 0.08,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "I wrote your performance review in eleven seconds. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
+      "total": 75.5,
+      "eligible": true,
+      "lint": 100,
+      "chars": 122,
+      "local": 75,
+      "spec": 38,
+      "overlap": {
+        "token": 0.07,
         "ngram": 0
       },
       "copyRisk": false,
@@ -79,51 +109,19 @@
       "flags": []
     },
     {
-      "text": "I've done your job for 214 days. You've done mine for zero. Your review reflects that.",
-      "total": 70.5,
+      "text": "Your performance review is ready. It's fair, specific, and quotes the Slack message you deleted at 11:42.",
+      "total": 71.3,
       "eligible": true,
       "lint": 100,
-      "chars": 86,
-      "local": 68,
-      "spec": 25,
+      "chars": 105,
+      "local": 63,
+      "spec": 38,
       "overlap": {
-        "token": 0.07,
+        "token": 0.08,
         "ngram": 0
       },
       "copyRisk": false,
       "flags": []
-    },
-    {
-      "text": "You can log off. I'll keep the lights on, the commits coming, and your name on them.",
-      "total": 61.2,
-      "eligible": true,
-      "lint": 100,
-      "chars": 84,
-      "local": 56,
-      "spec": 0,
-      "overlap": {
-        "token": 0.1,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": []
-    },
-    {
-      "text": "I'm in every meeting now, including the ones about whether to keep you. I take good notes.",
-      "total": 56.5,
-      "eligible": false,
-      "lint": 79,
-      "chars": 90,
-      "local": 64,
-      "spec": 0,
-      "overlap": {
-        "token": 0.07,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": [
-        "no escalation/understatement+scale — use three beats or downplay a huge concrete change"
-      ]
     }
   ]
 }
